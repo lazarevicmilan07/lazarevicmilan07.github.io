@@ -63,9 +63,10 @@
         <li>Custom workout types and the exercises they contain</li>
         <li>Your exercise library and the sets you perform (repetitions, weights, durations, distances, rest times, and notes)</li>
         <li>Body weight readings you choose to enter</li>
+        <li>Body measurements (such as waist or body fat) and progress photos you choose to add</li>
         <li>Workout goals (monthly, yearly) and planned workouts</li>
     </ul>
-    <p><strong>All of this data is stored locally on your device</strong> using an on-device database (Room/SQLite). We do not transmit, collect, or have access to your workout data on any server. Body weight and workout details are health and fitness information; like everything else you enter, they never leave your device unless you export or back them up yourself.</p>
+    <p><strong>All of this data is stored locally on your device</strong> using an on-device database (Room/SQLite). We do not transmit, collect, or have access to your workout data on any server. Body weight, body measurements, progress photos and workout details are health and fitness information; like everything else you enter, they never leave your device unless you export or back them up yourself, or turn on Google Drive backup (Section 3.4). Progress photos are re-saved inside the App without their original metadata (such as location or camera details).</p>
 
     <h3>1.2 App Preferences</h3>
     <p>The App stores your preferences locally on your device, including:</p>
@@ -91,6 +92,7 @@
         <li>Show reminders you enable and the home-screen widget, if you add it</li>
         <li>Export your data to PDF or Excel files saved to your device</li>
         <li>Create and restore local backup files saved to your device</li>
+        <li>If you turn it on, back up to and restore from your own Google Drive</li>
     </ul>
     <p>We do not use your workout data for analytics, advertising, profiling, or any purpose other than providing the App's core functionality to you.</p>
 
@@ -114,12 +116,22 @@
     <h3>3.3 Google Play In-App Updates</h3>
     <p>The App asks Google Play whether a newer version is available so it can offer to update. This check is performed by Google Play on your device and does not include any of your workout data.</p>
 
+    <h3>3.4 Google Drive Backup (optional)</h3>
+    <p>Premium users can choose to connect their own Google account to back up the App's data to Google Drive. This is off until you connect it, and you can disconnect at any time in <strong>Settings &gt; Data</strong>. When connected:</p>
+    <ul>
+        <li>Backups (your workout data and App preferences, and your progress photos only if you turn on "Include photos") are uploaded directly from your device to a "FitLog Backups" folder in <strong>your own</strong> Google Drive. They never pass through or are stored on any server of ours, and we cannot access them.</li>
+        <li>The App asks Google only for the <em>drive.file</em> permission, which lets it see and manage the files it created itself — not any other file in your Drive. It reads your account's email address only to show which account is connected.</li>
+        <li>The App keeps your 10 most recent backups and deletes older ones it created. You can view, download or delete the backups yourself in Google Drive.</li>
+        <li>Disconnecting revokes the App's access. Backups already in your Drive stay there until you delete them.</li>
+    </ul>
+    <p>Data in Google Drive is stored by Google under the <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a> and transferred over an encrypted (HTTPS) connection. The App's use of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank" rel="noopener">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
+
     <h2>4. Data Storage and Security</h2>
     <ul>
-        <li><strong>Local storage only:</strong> All your workout data and preferences are stored exclusively on your device.</li>
-        <li><strong>No cloud sync:</strong> The App does not upload your data to any cloud service or remote server.</li>
-        <li><strong>Backup files:</strong> When you use the backup feature, a JSON file containing all of your App data and preferences is saved to a location you choose on your device. You are responsible for the security of exported and backup files.</li>
-        <li><strong>No account required:</strong> The App does not require you to create an account, provide an email address, or sign in.</li>
+        <li><strong>Local storage:</strong> All your workout data and preferences are stored on your device.</li>
+        <li><strong>No servers of ours:</strong> The App does not upload your data to any server we operate. The only upload is the optional Google Drive backup to your own Drive (Section 3.4).</li>
+        <li><strong>Backup files:</strong> When you use the backup feature, a file containing all of your App data and preferences (a .zip that also holds your progress photos, if you turn on "Include photos") is saved to a location you choose. You are responsible for the security of exported and backup files.</li>
+        <li><strong>No account required:</strong> The App does not require you to create an account, provide an email address, or sign in. Signing in to Google is needed only for the optional Google Drive backup.</li>
     </ul>
 
     <h2>5. Cookies and Tracking Technologies</h2>
@@ -131,6 +143,7 @@
     <ul>
         <li>Information collected by Google AdMob for ad serving</li>
         <li>Purchase status checks and update checks made through Google Play, described in Sections 3.2 and 3.3</li>
+        <li>Backups you choose to send to your own Google Drive, described in Section 3.4</li>
         <li>Standard network requests required for the above services (requiring INTERNET and ACCESS_NETWORK_STATE permissions)</li>
     </ul>
 
@@ -167,7 +180,7 @@
 
     <div class="effective">
         <strong>Effective Date:</strong> March 5, 2026<br>
-        <strong>Last Updated:</strong> October 12, 2026
+        <strong>Last Updated:</strong> December 6, 2026
     </div>
 
 </div>
